@@ -775,7 +775,7 @@ app.get('/', (req, res) => {
         loadPublicData();
     </script>
 </body>
-</html>`;
+</html>';
     res.send(publicHTML);
 });
 
@@ -790,7 +790,7 @@ module.exports = app;
 // Local Development Fallback
 if (require.main === module) {
     app.listen(PORT, async () => {
-        console.log(`Server running on port ${PORT}`);
+        console.log(Server running on port ${PORT});
         try {
             await connectDB();
         } catch (e) {
