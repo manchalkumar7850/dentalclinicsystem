@@ -281,7 +281,7 @@ app.get('/admin', (req, res) => {
 });
 
 app.get('/', (req, res) => {
-    const publicHTML = <!DOCTYPE html>
+    const publicHTML = '<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
