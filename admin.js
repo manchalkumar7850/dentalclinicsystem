@@ -2,7 +2,7 @@
 // This file exports the HTML, CSS, and JS for the admin page, following the strict 4-file architecture.
 
 module.exports = function getAdminHTML() {
-  return `<!DOCTYPE html>
+  return <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -383,5 +383,5 @@ module.exports = function getAdminHTML() {
         checkAuth();
     </script>
 </body>
-</html>`;
+</html> ;
 };
